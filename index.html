@@ -57,16 +57,16 @@ button{font:inherit;cursor:pointer}
    <h1>Fix the chewed drip line in an afternoon</h1>
    <p>Two repairs, one method: cut out the damage and join clean tubing with couplings. No glue, no tape, no special skills.</p>
    <div class="answer">
-    <span class="big">4 + 1</span>
-    Buy <b>4 couplings</b> plus <b>1 spare</b>. The torn section needs 2 (one at each end of the new tubing). The gnawed section needs 1 or 2. The brass part doesn't add more: you reuse it in the new piece.
+    <span class="big">3 + 1</span>
+    Buy <b>3 couplings</b> plus <b>1 spare</b>. The swale end needs 1, where new tubing meets old. The manzanita section needs 2, one at each end of its new piece. Your 6 valves and the end band are reused, or replaced if damaged.
    </div>
   </div>
   <figure class="fig" style="margin:0">
    <svg id="dia" viewBox="0 0 640 300" role="img" aria-labelledby="diat"><title id="diat">Splice diagram for the torn section</title></svg>
-   <div class="toggle" role="group" aria-label="How is the brass part attached?">
-    <span>How is your brass part attached?</span>
-    <button id="mInline" aria-pressed="true">Tubing goes into both sides</button>
-    <button id="mTop" aria-pressed="false">Pokes into the side of the tubing</button>
+   <div class="toggle" role="group" aria-label="Can you reuse the valves and band?">
+    <span>Can you reuse your valves and end band?</span>
+    <button id="mInline" aria-pressed="true">Yes, they're intact</button>
+    <button id="mTop" aria-pressed="false">No, I need new ones</button>
    </div>
   </figure>
  </div>
@@ -90,7 +90,7 @@ body.editing .note{display:block}
 <nav class="nav" aria-label="Sections">
  <div class="in">
   <div class="links">
-   <a href="#prep">Prep</a><a href="#shop">Shop</a><a href="#torn">Torn section</a><a href="#gnawed">Gnawed section</a><a href="#test">Test</a><a href="#help">Guides</a><a href="#raccoon">Raccoon</a>
+   <a href="#prep">Prep</a><a href="#shop">Shop</a><a href="#torn">Swale</a><a href="#gnawed">Manzanita</a><a href="#test">Test</a><a href="#help">Guides</a><a href="#raccoon">Raccoon</a>
   </div>
   <div class="tools"><button id="edit" aria-pressed="false">Edit</button><button id="reset">Reset</button></div>
  </div>
@@ -124,7 +124,7 @@ body.editing .note{display:block}
     <li><label><input type="checkbox"><span><b>Pause watering</b> in the controller app: "rain delay," "pause" or "off."</span></label></li>
     <li><label><input type="checkbox"><span><b>Uncover both damaged spots.</b> Pull mulch back about a foot on each side.</span></label></li>
     <li><label><input type="checkbox"><span><b>Cut a 2-inch sample</b> of tubing next to the damage. This is how the store matches the size.</span></label></li>
-    <li><label><input type="checkbox"><span><b>Save the brass part.</b> Pull it free, rinse off the dirt and bring it along.</span></label></li>
+    <li><label><input type="checkbox"><span><b>Find your 6 plug-in valves and the end band.</b> Rinse off the dirt, check for cracks and bring one along to match.</span></label></li>
     <li><label><input type="checkbox"><span><b>Look for tiny built-in holes</b> every foot or so. If you see them, it's "dripline," so buy dripline, not plain tubing.</span></label></li>
     <li><label><input type="checkbox"><span><b>Snap a photo</b> of each spot. A store employee can confirm parts from it.</span></label></li>
    </ul>
@@ -135,13 +135,13 @@ body.editing .note{display:block}
 
 <section class="band sec" id="shop">
  <div class="wrap">
-  <div data-e="shop-h"><h2>Shop</h2><p class="lede">Home Depot, Lowe's, Ace or an irrigation supply store. Bring the sample and the brass part.</p><span class="time">About $12–20</span></div>
+  <div data-e="shop-h"><h2>Shop</h2><p class="lede">Home Depot, Lowe's, Ace or an irrigation supply store. Bring the sample and one of your valves.</p><span class="time">About $25–35</span></div>
   <div>
    <ul class="check" data-list="shop">
-    <li><label><input type="checkbox"><span><b>5 couplings</b> (4 plus a spare) that match your tubing. Twist-lock or compression types are easiest for beginners.</span><span class="price">$2 ea</span></label></li>
-    <li><label><input type="checkbox"><span><b>3–5 ft of matching tubing</b> or dripline. Extra length is cheap insurance.</span><span class="price">$3–6</span></label></li>
-    <li><label><input type="checkbox"><span><b>Hole punch tool</b>, only if your brass part pokes into the side of the tubing.</span><span class="price">$3–5</span></label></li>
-    <li><label><input type="checkbox"><span><b>Replacement brass part</b>, only if yours is cracked or its barbs are chewed.</span><span class="price">$3–8</span></label></li>
+    <li><label><input type="checkbox"><span><b>4 couplings</b> (3 plus a spare) that match your tubing. Twist-lock or compression types are easiest for beginners.</span><span class="price">$2 ea</span></label></li>
+    <li><label><input type="checkbox"><span><b>About 12 ft of matching tubing</b> or dripline: 4.5 ft for the swale, 5.5 ft for the manzanita, plus a little extra.</span><span class="price">$10–20</span></label></li>
+    <li><label><input type="checkbox"><span><b>Hole punch tool</b> for the plug-in valve holes. Grab a couple of goof plugs too, to seal any spare hole.</span><span class="price">$3–5</span></label></li>
+    <li><label><input type="checkbox"><span><b>Replacement valves or end band</b>, only if any of your 6 valves or the 1 band are lost or cracked. Bring one to match.</span><span class="price">$3–8</span></label></li>
     <li><label><input type="checkbox"><span><b>Sharp pruners</b> or a tubing cutter, if you don't own any.</span><span class="price">$8–15</span></label></li>
    </ul>
    <div class="prog"><div><i></i></div><span>0 of 5</span></div>
@@ -163,30 +163,31 @@ body.m-inline li[data-mode=inline],body.m-top li[data-mode=top]{display:grid}
 
 <section class="band sec" id="torn">
  <div class="wrap">
-  <div data-e="torn-h"><h2>Torn section</h2><p class="lede">Bridge the gap with new tubing, with a coupling at each end and the brass part back in the middle.</p><span class="time">20–30 min · 2 couplings</span></div>
+  <div data-e="torn-h"><h2>Swale: torn end</h2><p class="lede">Missing 4.5 ft, including the end of the line: new tubing, valves back in, band back on the end.</p><span class="time">20–30 min · 1 coupling</span></div>
   <div data-e="torn-b">
    <ol class="steps">
-    <li><p><b>Trim both ends</b> back to clean, round, undamaged tubing. Cut straight across.</p></li>
-    <li><p><b>Measure the gap</b> and cut new tubing to fit. A little long is fine; too short won't reach.</p></li>
-    <li><p><b>Soften the ends</b> by dipping each tube end in hot tap water for about 30 seconds.</p></li>
-    <li><p><b>Join one side:</b> push old tubing onto one end of a coupling and new tubing onto the other. Wiggle until it's fully seated, then twist the collar tight if it has one.</p></li>
-    <li data-mode="inline"><p><b>Put the brass part back:</b> cut the new tubing where the old part sat, then push one cut end onto each side of the brass part.</p></li>
-    <li data-mode="top"><p><b>Put the brass part back:</b> punch a hole in the new tubing where the old one sat and press the brass part's barb firmly into it.</p></li>
-    <li><p><b>Join the other side</b> with the second coupling, new tubing to old.</p></li>
+    <li><p><b>Trim the old tubing</b> back to clean, round, undamaged tubing. Cut straight across.</p></li>
+    <li><p><b>Measure what's missing,</b> from the cut to where the line used to end, and cut new tubing to match (about 4.5 ft). A little long is fine; too short won't reach.</p></li>
+    <li><p><b>Soften the ends</b> by dipping the old and new tubing ends in hot tap water for about 30 seconds.</p></li>
+    <li><p><b>Join old to new:</b> push the old tubing onto one end of the coupling and the new tubing onto the other. Wiggle until it's fully seated, then twist the collar tight if it has one.</p></li>
+    <li data-mode="inline"><p><b>Put the valves back:</b> punch a hole in the new tubing where each valve sat, then press each valve in firmly, wiggling until it's snug.</p></li>
+    <li data-mode="top"><p><b>Add new valves:</b> space them like the originals. Punch a hole in the new tubing at each spot, then press each new valve in firmly.</p></li>
+    <li><p><b>Close the end:</b> fold the last inch of tubing back on itself and slide the band over the fold to squeeze it shut. If your end closure is a cap or plug instead, push it into the end.</p></li>
    </ol>
-   <p class="tip"><b>Brass part wobbly or leaking?</b> Its barbs may be chewed. Replace it rather than forcing it.</p>
+   <p class="tip"><b>Valve loose or leaking?</b> The hole may be too big. Seal it with a goof plug and punch a fresh hole a few inches over.</p>
   </div>
  </div>
 </section>
 
 <section class="band sec" id="gnawed">
  <div class="wrap">
-  <div data-e="gnaw-h"><h2>Gnawed section</h2><p class="lede">Gnaw marks hide pinholes. Cut them out instead of taping over them.</p><span class="time">10–15 min · 1–2 couplings</span></div>
+  <div data-e="gnaw-h"><h2>Manzanita: gnawed</h2><p class="lede">Cut out the chewed 5.5 ft and replace it. Gnaw marks hide pinholes, so taping won't hold.</p><span class="time">20–30 min · 2 couplings</span></div>
   <div data-e="gnaw-b">
    <ol class="steps">
     <li><p><b>Check how long the damage is.</b> Run a finger along it: any dent, scrape or flat spot counts.</p></li>
-    <li><p><b>A few inches or less:</b> cut it out, soften both ends and push them onto <b>one coupling</b>. Tubing usually has enough slack to close the gap.</p></li>
-    <li><p><b>Longer than that:</b> splice in a new piece with <b>two couplings</b>, following the torn-section steps (skip the brass part).</p></li>
+    <li><p><b>Cut out the chewed stretch</b> (5.5 ft in your case), cutting straight across through clean tubing at both ends. Note where each valve sat.</p></li>
+    <li><p><b>Splice in 5.5 ft of new tubing</b> with <b>two couplings</b>, one at each end. Soften the ends in hot water first and push each onto its coupling until seated.</p></li>
+    <li><p><b>Put the valves back</b> that sat in that stretch: punch a hole where each one was and press it in firmly.</p></li>
    </ol>
   </div>
  </div>
@@ -198,7 +199,7 @@ body.m-inline li[data-mode=inline],body.m-top li[data-mode=top]{display:grid}
   <div>
    <ul class="check" data-list="test">
     <li><label><input type="checkbox"><span><b>Run the zone manually</b> for 5 minutes from the app.</span></label></li>
-    <li><label><input type="checkbox"><span><b>Check every joint.</b> Look for spray, drips or bubbling at each coupling and at the brass part.</span></label></li>
+    <li><label><input type="checkbox"><span><b>Check every joint and valve.</b> Look for spray, drips or bubbling at each coupling, valve and the end band.</span></label></li>
     <li><label><input type="checkbox"><span><b>Fix any leak:</b> push the tubing on further or tighten the collar, then retest.</span></label></li>
     <li><label><input type="checkbox"><span><b>Cover with 2–3" of mulch.</b> Hidden tubing gets chewed less.</span></label></li>
     <li><label><input type="checkbox"><span><b>Turn the schedule back on.</b></span></label></li>
@@ -267,23 +268,18 @@ const svg=document.getElementById('dia');
 const tube=(x,w,c)=>`<rect x="${x}" y="128" width="${w}" height="26" rx="13" fill="${c}"/>`;
 const coup=(x,label)=>`<rect x="${x}" y="120" width="34" height="42" rx="6" fill="#5fc4a8"/><rect x="${x+12}" y="114" width="10" height="54" rx="3" fill="#3a9a80"/><text x="${x+17}" y="196" fill="#bfe3d6" font-size="16" text-anchor="middle">${label}</text>`;
 function draw(mode){
- const old='#1b1f1e',nu='#3c4744';
- let mid;
- if(mode==='inline'){
-  mid=tube(196,96,nu)+`<rect x="292" y="122" width="56" height="38" rx="8" fill="#e0b45c"/><rect x="304" y="104" width="32" height="20" rx="4" fill="#c79a42"/>`+tube(348,96,nu);
- }else{
-  mid=tube(196,248,nu)+`<rect x="308" y="98" width="24" height="32" rx="4" fill="#e0b45c"/><circle cx="320" cy="96" r="12" fill="#c79a42"/>`;
- }
+ const old='#1b1f1e',nu='#3c4744',reuse=mode==='inline';
+ const vc=reuse?'#e0b45c':'#5fc4a8',vd=reuse?'#c79a42':'#3a9a80';
+ const valve=x=>`<rect x="${x-7}" y="104" width="14" height="26" rx="3" fill="${vd}"/><circle cx="${x}" cy="100" r="11" fill="${vc}"/><text x="${x}" y="196" fill="#f3cf86" font-size="16" text-anchor="middle">valve</text>`;
  svg.innerHTML=
- `<text x="20" y="40" fill="#fff" font-size="22" font-weight="800">The torn section, repaired</text>`+
- `<text x="20" y="66" fill="#bfe3d6" font-size="16" font-style="italic">${mode==='inline'?'Brass part sits between two new pieces':'Brass part plugs into the new piece'}</text>`+
- tube(10,152,old)+coup(162,'coupling')+mid+coup(444,'coupling')+tube(478,152,old)+
- `<text x="86" y="112" fill="#bfe3d6" font-size="16" text-anchor="middle">old tubing</text>`+
- `<text x="554" y="112" fill="#bfe3d6" font-size="16" text-anchor="middle">old tubing</text>`+
- `<text x="320" y="196" fill="#f3cf86" font-size="16" text-anchor="middle">brass part (reused)</text>`+
- `<path d="M196 222 H444" stroke="#5fc4a8" stroke-width="2"/><path d="M196 214 V230 M444 214 V230" stroke="#5fc4a8" stroke-width="2"/>`+
- `<text x="320" y="252" fill="#fff" font-size="17" text-anchor="middle">new tubing fills the gap</text>`+
- `<text x="320" y="282" fill="#f3cf86" font-size="17" text-anchor="middle" font-weight="600">= 2 couplings</text>`;
+ `<text x="20" y="40" fill="#fff" font-size="22" font-weight="800">The swale end, repaired</text>`+
+ `<text x="20" y="66" fill="#bfe3d6" font-size="16" font-style="italic">${reuse?'Valves and band go back on':'New valves and a new band go on'}</text>`+
+ tube(10,180,old)+coup(190,'coupling')+tube(224,336,nu)+valve(300)+valve(410)+
+ `<rect x="538" y="118" width="14" height="46" rx="5" fill="${reuse?'#ffffff':'#5fc4a8'}"/><text x="545" y="196" fill="#f3cf86" font-size="16" text-anchor="middle">end band</text>`+
+ `<text x="100" y="112" fill="#bfe3d6" font-size="16" text-anchor="middle">old tubing</text>`+
+ `<path d="M224 222 H560" stroke="#5fc4a8" stroke-width="2"/><path d="M224 214 V230 M560 214 V230" stroke="#5fc4a8" stroke-width="2"/>`+
+ `<text x="392" y="252" fill="#fff" font-size="17" text-anchor="middle">new tubing</text>`+
+ `<text x="392" y="282" fill="#f3cf86" font-size="17" text-anchor="middle" font-weight="600">= 1 coupling</text>`;
 }
 const bI=document.getElementById('mInline'),bT=document.getElementById('mTop');
 function setMode(m){
